@@ -1,0 +1,2 @@
+import { z } from "zod";
+export const productNumbers = z.object({ price: z.number().int().nonnegative(), promo_price: z.number().int().positive().nullable(), stock: z.number().int().nonnegative() }).refine(p => p.promo_price === null || p.promo_price < p.price, { message: "La promoción debe ser menor al precio minorista y mayor a cero", path: ["promo_price"] });
