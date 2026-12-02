@@ -1,0 +1,1 @@
+ALTER POLICY "public read settings" ON public.store_settings TO anon, authenticated USING (id = 1);

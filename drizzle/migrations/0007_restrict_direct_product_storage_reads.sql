@@ -1,0 +1,1 @@
+DROP POLICY "read product media" ON storage.objects;
