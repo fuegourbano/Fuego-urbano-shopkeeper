@@ -1,0 +1,19 @@
+# Fuego Urbano completion
+- [x] Christmas 2026 visual campaign on the home page (hero, snow, gold accents, real-product collection, gift banners); admin, cart and WhatsApp untouched.
+- [x] Premium rounded gold buttons with touch press feedback and photo category cards on the home page.
+- [ ] Make Christmas banner texts editable from the admin — waiting on owner approval to add fields to the admin panel.
+- [x] Add administrator email authorization and self-service confirmed signup; verified owner access, a second authorized test account's dashboard/products/categories, session persistence, logout, mobile fit and backend denial of unauthorized grants/private lists. Eleven focused tests pass.
+- [x] Authorize the owner's requested client email fuegourbanopy2020@gmail.com through the owner's signed-in panel; preserve existing administrator.
+- [ ] Verify the actual client's sign-in — waiting for the client to create their own password at /admin and confirm their email; no client account exists yet. Second-administrator flow verified with a temporary account.
+- [x] Optimize only public photos: preserve a protected source/data/original-photo backup, create WebP sizes, lazy-load secondary images, safely revalidate product browser caches and compare mobile speed and appearance.
+- [x] Correct public bilingual search and live photo/name/price suggestions; verified remera, camisa, pantalón, jeans, zapatilla, partial terms, Portuguese, SKU, empty results, photos and product/catalog navigation on desktop/mobile using existing public products only.
+- [x] Correct admin confirmation redirects and session transitions; explicitly authorize the owner's confirmed account and verify access persistence, logout and signed-out access denial. Fresh email-link delivery remains untested; existing auth logs prove email confirmation succeeded.
+- [x] Finish requested product administration: filters, subcategories, promotions, durable optimized photos and import.
+- [x] Secure first-administrator access; remove automatic claiming and keep email confirmation and recovery.
+- [x] Preserve stock consistency transactionally on confirmed/cancelled orders without consuming stock on WhatsApp opening.
+- [ ] Product CRUD, photo uploads, spreadsheet writes, stock confirmation and recovery email end-to-end remain outside this authentication-only request; authenticated access and product-list reads are verified with the owner's confirmed and authorized account.
+- [x] Complete missing administration pages: categories, shipping, coupons, settings, orders, wholesale leads, CSV/XLSX import.
+- [x] Complete page metadata and public presentation checks.
+- [ ] Validate remaining cart, checkout and administration write flows against live data in a separate authorized task; catalog and official WhatsApp links are verified, and authenticated admin reads now pass.
+- [x] Configure official store WhatsApp: +595 994 649 714.
+- [ ] Confirm real address and commercial data with the owner before launch — waiting on owner information.
