@@ -1,0 +1,358 @@
+{
+  "/__l5e/assets-v1/7cd7b9ed-3c42-4fb6-b96f-7c766e9596de/demo-gorra.jpg": {
+    "width": 1024,
+    "height": 1200,
+    "variants": [
+      {
+        "width": 160,
+        "url": "/__l5e/assets-v1/2fcf0ef8-4ad4-41f9-9fbf-5b8872d2281c/demo-gorra-160.webp"
+      },
+      {
+        "width": 320,
+        "url": "/__l5e/assets-v1/de88fbe5-5f0d-4f62-a03c-65971182d731/demo-gorra-320.webp"
+      },
+      {
+        "width": 640,
+        "url": "/__l5e/assets-v1/3b34e4b8-15c3-4805-9a40-d0c8fbb1b5dc/demo-gorra-640.webp"
+      },
+      {
+        "width": 960,
+        "url": "/__l5e/assets-v1/5e46a0d5-116b-42c9-b2ba-1b4f5b07fdf6/demo-gorra-960.webp"
+      },
+      {
+        "width": 1024,
+        "url": "/__l5e/assets-v1/732278ee-ef95-465d-93d1-82efd9c9198d/demo-gorra-1024.webp"
+      }
+    ]
+  },
+  "/__l5e/assets-v1/c83b32dc-51d9-4393-94af-9d2598b959fb/demo-buzo.jpg": {
+    "width": 1024,
+    "height": 1200,
+    "variants": [
+      {
+        "width": 160,
+        "url": "/__l5e/assets-v1/ce684648-5671-490e-91b7-0ed1bbe68a1c/demo-buzo-160.webp"
+      },
+      {
+        "width": 320,
+        "url": "/__l5e/assets-v1/484dfdfa-30f7-41b7-882b-4ae8eecbab23/demo-buzo-320.webp"
+      },
+      {
+        "width": 640,
+        "url": "/__l5e/assets-v1/ccc7416d-6fd6-4bce-bcb7-653d75c0ad8e/demo-buzo-640.webp"
+      },
+      {
+        "width": 960,
+        "url": "/__l5e/assets-v1/6d72f371-39e4-4b74-84fe-3a15ecb64a28/demo-buzo-960.webp"
+      },
+      {
+        "width": 1024,
+        "url": "/__l5e/assets-v1/9cbf0cac-d2da-42a0-a8b1-7e1958cd1c0b/demo-buzo-1024.webp"
+      }
+    ]
+  },
+  "/__l5e/assets-v1/20f7e5dd-bc9f-40f9-ac19-7740637d66f8/demo-accesorios.jpg": {
+    "width": 1024,
+    "height": 1200,
+    "variants": [
+      {
+        "width": 160,
+        "url": "/__l5e/assets-v1/3972b201-1d80-4e22-895d-34a0ab8e1107/demo-accesorios-160.webp"
+      },
+      {
+        "width": 320,
+        "url": "/__l5e/assets-v1/32bbd1c7-7a72-4779-9f90-5cfa16f428f1/demo-accesorios-320.webp"
+      },
+      {
+        "width": 640,
+        "url": "/__l5e/assets-v1/ac5bfa8f-4b47-4132-97a1-51752aedaea0/demo-accesorios-640.webp"
+      },
+      {
+        "width": 960,
+        "url": "/__l5e/assets-v1/14424c0a-0632-4db4-9b8e-c6e8960d7c32/demo-accesorios-960.webp"
+      },
+      {
+        "width": 1024,
+        "url": "/__l5e/assets-v1/34c438b4-ed01-4bec-b37c-0ef0547af55b/demo-accesorios-1024.webp"
+      }
+    ]
+  },
+  "/__l5e/assets-v1/be2d85f7-f116-444e-8c79-c9fe4131ba6e/bermuda-jean.jpg": {
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      {
+        "width": 160,
+        "url": "/__l5e/assets-v1/fbffac67-939b-4905-bb45-d566cd25186d/bermuda-jean-160.webp"
+      },
+      {
+        "width": 320,
+        "url": "/__l5e/assets-v1/b4da2047-7026-40a2-b87d-d9af1356c713/bermuda-jean-320.webp"
+      },
+      {
+        "width": 640,
+        "url": "/__l5e/assets-v1/51e28612-9280-4093-b837-8abb262ee99f/bermuda-jean-640.webp"
+      },
+      {
+        "width": 960,
+        "url": "/__l5e/assets-v1/9b27a86a-a83f-4537-baf7-e8e7eb6d1ba0/bermuda-jean-960.webp"
+      },
+      {
+        "width": 1200,
+        "url": "/__l5e/assets-v1/b794d94f-c699-4071-ae78-3c55d101242f/bermuda-jean-1200.webp"
+      }
+    ]
+  },
+  "/__l5e/assets-v1/6ef4aa84-f09b-4322-9c96-bab50cfe5eba/logo-fuego.png": {
+    "width": 849,
+    "height": 844,
+    "variants": [
+      {
+        "width": 160,
+        "url": "/__l5e/assets-v1/dacedfd1-3601-4065-9fff-3e5c1bacb12b/logo-fuego-160.webp"
+      },
+      {
+        "width": 320,
+        "url": "/__l5e/assets-v1/5790ff8f-dc5c-4dae-b031-1533340a42d9/logo-fuego-320.webp"
+      },
+      {
+        "width": 640,
+        "url": "/__l5e/assets-v1/267ab209-6e65-4bbf-a4f6-e5c71f1f731f/logo-fuego-640.webp"
+      },
+      {
+        "width": 849,
+        "url": "/__l5e/assets-v1/7d35212e-050e-4fb5-b9e0-a61e2370fccc/logo-fuego-849.webp"
+      }
+    ]
+  },
+  "/__l5e/assets-v1/1dd6003c-abbc-4008-bdc8-c92a2bcaab7e/demo-mujer-conjunto.jpg": {
+    "width": 1024,
+    "height": 1200,
+    "variants": [
+      {
+        "width": 160,
+        "url": "/__l5e/assets-v1/b283d50c-1605-4c1c-8acb-d7f41e82dd2a/demo-mujer-conjunto-160.webp"
+      },
+      {
+        "width": 320,
+        "url": "/__l5e/assets-v1/99ba0a14-322b-4e06-bd6d-c58ae87fe391/demo-mujer-conjunto-320.webp"
+      },
+      {
+        "width": 640,
+        "url": "/__l5e/assets-v1/394d9d70-26ad-4f01-80a2-b94439a94e7e/demo-mujer-conjunto-640.webp"
+      },
+      {
+        "width": 960,
+        "url": "/__l5e/assets-v1/d786dfc5-22fe-4aca-892d-62451f3f6468/demo-mujer-conjunto-960.webp"
+      },
+      {
+        "width": 1024,
+        "url": "/__l5e/assets-v1/c22531f9-5b06-4a4c-9aeb-a515ffcb4891/demo-mujer-conjunto-1024.webp"
+      }
+    ]
+  },
+  "/__l5e/assets-v1/bf59e56a-cb54-451f-bb36-95d3700a5c73/outfit-good-things.jpg": {
+    "width": 994,
+    "height": 1149,
+    "variants": [
+      {
+        "width": 160,
+        "url": "/__l5e/assets-v1/99c6c406-5790-4ce9-8956-567e03a3f4eb/outfit-good-things-160.webp"
+      },
+      {
+        "width": 320,
+        "url": "/__l5e/assets-v1/2ade2863-1704-4bfd-b141-bfa7695da798/outfit-good-things-320.webp"
+      },
+      {
+        "width": 640,
+        "url": "/__l5e/assets-v1/d0e2a470-4e66-476d-90d2-b701d957ccb1/outfit-good-things-640.webp"
+      },
+      {
+        "width": 960,
+        "url": "/__l5e/assets-v1/5b9dc955-7b8b-49d7-acdf-91d0990fd3a3/outfit-good-things-960.webp"
+      },
+      {
+        "width": 994,
+        "url": "/__l5e/assets-v1/688ae9d0-5072-4a27-a290-4e5bab31a686/outfit-good-things-994.webp"
+      }
+    ]
+  },
+  "/__l5e/assets-v1/1a44b60a-62db-49b1-862e-fcf8c0ed1a87/pantalon-cargo.jpg": {
+    "width": 1001,
+    "height": 1189,
+    "variants": [
+      {
+        "width": 160,
+        "url": "/__l5e/assets-v1/e19ee8e4-d0b9-4e48-9069-4ecb192af7a8/pantalon-cargo-160.webp"
+      },
+      {
+        "width": 320,
+        "url": "/__l5e/assets-v1/54e202b3-3eb4-46fd-9774-fbb1dc7ee73c/pantalon-cargo-320.webp"
+      },
+      {
+        "width": 640,
+        "url": "/__l5e/assets-v1/e27b5699-d5c5-4fe2-a6d6-3647165fcfa9/pantalon-cargo-640.webp"
+      },
+      {
+        "width": 960,
+        "url": "/__l5e/assets-v1/68755ca1-99d2-43e5-954b-d57f3e207294/pantalon-cargo-960.webp"
+      },
+      {
+        "width": 1001,
+        "url": "/__l5e/assets-v1/4461eaa5-152e-486a-9391-971668531176/pantalon-cargo-1001.webp"
+      }
+    ]
+  },
+  "/__l5e/assets-v1/df507932-5257-4777-aa8f-69f12d5bc7ea/remera-better-days.jpg": {
+    "width": 1009,
+    "height": 1191,
+    "variants": [
+      {
+        "width": 160,
+        "url": "/__l5e/assets-v1/78c9ae97-3ce5-4664-aa4b-5c161bcd2a6a/remera-better-days-160.webp"
+      },
+      {
+        "width": 320,
+        "url": "/__l5e/assets-v1/34ba960c-c9c4-4f96-9caf-864442cfdef3/remera-better-days-320.webp"
+      },
+      {
+        "width": 640,
+        "url": "/__l5e/assets-v1/89bd0be2-8f5c-4a98-988e-1eaea2ac5ce8/remera-better-days-640.webp"
+      },
+      {
+        "width": 960,
+        "url": "/__l5e/assets-v1/aee7a8ae-fcfd-4f4a-a39f-6b02c561cec5/remera-better-days-960.webp"
+      },
+      {
+        "width": 1009,
+        "url": "/__l5e/assets-v1/dd5f218d-54ff-4b64-8862-ffe2dafbb236/remera-better-days-1009.webp"
+      }
+    ]
+  },
+  "/__l5e/assets-v1/008499f3-6624-43f2-a425-5adec5212023/remera-dimont.jpg": {
+    "width": 1019,
+    "height": 1191,
+    "variants": [
+      {
+        "width": 160,
+        "url": "/__l5e/assets-v1/f7f7952d-c5cb-4aef-b319-9d76e09fb966/remera-dimont-160.webp"
+      },
+      {
+        "width": 320,
+        "url": "/__l5e/assets-v1/681b549b-ceb0-4eef-8f46-4a99dbc38214/remera-dimont-320.webp"
+      },
+      {
+        "width": 640,
+        "url": "/__l5e/assets-v1/7a400701-a2d0-4604-b9d0-c1d6ffd7c92f/remera-dimont-640.webp"
+      },
+      {
+        "width": 960,
+        "url": "/__l5e/assets-v1/db736432-04f5-41ba-88c1-4ceda0f6bb71/remera-dimont-960.webp"
+      },
+      {
+        "width": 1019,
+        "url": "/__l5e/assets-v1/d8a4cea0-6048-4cdd-adf4-fbe4054ff398/remera-dimont-1019.webp"
+      }
+    ]
+  },
+  "/__l5e/assets-v1/ec8f72ac-dfee-4b6c-bec5-03ae622b24fd/tienda-interior.jpg": {
+    "width": 1001,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 160,
+        "url": "/__l5e/assets-v1/f6d07fc6-b5aa-49e7-a08d-a755eefe2157/tienda-interior-160.webp"
+      },
+      {
+        "width": 320,
+        "url": "/__l5e/assets-v1/077c8914-e771-487b-ade5-dcbffecf884b/tienda-interior-320.webp"
+      },
+      {
+        "width": 640,
+        "url": "/__l5e/assets-v1/86aeb087-bdd0-4de9-9ca7-a7a2100764ab/tienda-interior-640.webp"
+      },
+      {
+        "width": 960,
+        "url": "/__l5e/assets-v1/8e8c20e8-3239-4e5c-8aa8-eb567c4c2f60/tienda-interior-960.webp"
+      },
+      {
+        "width": 1001,
+        "url": "/__l5e/assets-v1/9ec4a223-bd38-43e1-9285-7ac2a4238837/tienda-interior-1001.webp"
+      }
+    ]
+  },
+  "/__l5e/assets-v1/82d30b55-89d2-4929-9427-68d2d1817196/tienda-pared.jpg": {
+    "width": 1014,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 160,
+        "url": "/__l5e/assets-v1/fafd1e3c-9b4a-4c51-8025-0e7d30d17f85/tienda-pared-160.webp"
+      },
+      {
+        "width": 320,
+        "url": "/__l5e/assets-v1/a9f43b4f-23e0-47e2-9843-92e5567fe82b/tienda-pared-320.webp"
+      },
+      {
+        "width": 640,
+        "url": "/__l5e/assets-v1/2b839298-9581-4476-a0c7-9aa1d4614128/tienda-pared-640.webp"
+      },
+      {
+        "width": 960,
+        "url": "/__l5e/assets-v1/8864a78f-5c8c-4ac2-8fb2-aa648c85b204/tienda-pared-960.webp"
+      },
+      {
+        "width": 1014,
+        "url": "/__l5e/assets-v1/595e8164-d7ec-45e8-b66e-18906de3925f/tienda-pared-1014.webp"
+      }
+    ]
+  },
+  "/__l5e/assets-v1/04857514-de7f-4cce-b6e9-320745406e19/zapatillas-rojas.jpg": {
+    "width": 1002,
+    "height": 1160,
+    "variants": [
+      {
+        "width": 160,
+        "url": "/__l5e/assets-v1/29251c1d-a870-443d-8453-7e633e506ec2/zapatillas-rojas-160.webp"
+      },
+      {
+        "width": 320,
+        "url": "/__l5e/assets-v1/6da1bcce-b648-43cb-b191-11c8cdaabd95/zapatillas-rojas-320.webp"
+      },
+      {
+        "width": 640,
+        "url": "/__l5e/assets-v1/8f0c72a5-9850-423d-949d-b9d1e3d49ef0/zapatillas-rojas-640.webp"
+      },
+      {
+        "width": 960,
+        "url": "/__l5e/assets-v1/576d13f0-fa97-4eac-aab3-2a1ed9556157/zapatillas-rojas-960.webp"
+      },
+      {
+        "width": 1002,
+        "url": "/__l5e/assets-v1/9f1dd407-b38c-4dc8-a6b8-7b8e8d4a8bda/zapatillas-rojas-1002.webp"
+      }
+    ]
+  },
+  "/__l5e/assets-v1/5bd181d9-37e4-45e0-bea8-1eae5c93caad/logo-fuego-navidad.png": {
+    "width": 900,
+    "height": 900,
+    "variants": [
+      {
+        "width": 160,
+        "url": "/__l5e/assets-v1/3ab79b17-36e9-4a60-bb6f-24c62ce8fed7/logo-fuego-navidad-160.webp"
+      },
+      {
+        "width": 320,
+        "url": "/__l5e/assets-v1/9dd5c09b-2d19-41d6-92ff-6d4ee2f6bb4b/logo-fuego-navidad-320.webp"
+      },
+      {
+        "width": 640,
+        "url": "/__l5e/assets-v1/abe2677f-b144-4530-900a-f62431f648a7/logo-fuego-navidad-640.webp"
+      },
+      {
+        "width": 900,
+        "url": "/__l5e/assets-v1/62f5bd9d-f3db-403c-b8ad-8eaa358aea8b/logo-fuego-navidad-900.webp"
+      }
+    ]
+  }
+}
